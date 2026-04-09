@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About"
+  },
+  "home": {
+    "title": "Welcome to Our Website",
+    "subtitle": "A simple Next.js app with multilingual support",
+    "description": "This website supports English, Russian, and Tajik languages. Use the language switcher in the navigation bar to change the language.",
+    "cta": "Learn More"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Who we are",
+    "description": "We are a team of developers passionate about building great web applications. Our goal is to create accessible and multilingual experiences for users around the world.",
+    "team": "Our Team",
+    "member1": "Muhammadyusuf — Lead Developer",
+    "member2": "Alex — UI Designer",
+    "member3": "Sara — Project Manager"
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  }
+}
