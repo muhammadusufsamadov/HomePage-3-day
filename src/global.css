@@ -1,0 +1,47 @@
+.box{
+    width: 340px;
+    padding: 20px 10px;
+    border: 1px solid lightgray;
+    border-radius: 14px;
+    box-shadow: 0px 0px 10px lightgray;
+    text-align: center;
+    font-family: monospace;
+}
+.mainBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 90%;
+    gap: 24px;
+}
+.Active{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    align-items: center;
+    padding: 3px 12px;
+    background-color: rgba(0, 128, 0, 0.091);
+    color: green;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.Inactive{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    align-items: center;
+    padding: 3px 12px;
+    background-color: rgba(255, 2, 2, 0.098);
+    color: rgb(128, 0, 0);
+    width: 130px;
+    border-radius: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
